@@ -1,0 +1,35 @@
+# Idea (Azienda Committente)
+Lo scopo del sistema di gestione dei voli online è facilitare la gestione dei voli e creare un'applicazione conveniente e facile da usare per i passeggeri, fornendo la possibilita' di acquistare i biglietti aerei da **chiosco**. 
+
+Il sistema si basa su un database relazionale con le sue funzioni di gestione e prenotazione del volo. Avremo un server di database che supporta centinaia delle principali città del mondo e migliaia di voli della compagnia aerea. Soprattutto, speriamo di offrire un'esperienza conveniente per l'utente, intuitiva e facile da usare, insieme ai migliori prezzi disponibili.
+
+Inoltre la lista dei passeggeri di ogni volo potra' essere disponibile agli assistenti di volo che dovranno assicurarsi che tutti i passeggeri siano imbarcati.
+
+# Risultati attesi (Azienda Committente)
+Visto che operiamo in tanti aereoporti sparsi per il mondo, ogni aereoporto dovra' offrire dei chioschi per l'aquisto dei biglietti. Naturalmente piu' e' grande l'aereoporto piu' chioschi dovranno essere installati.
+Ci sara' un chiosco per l'assistente di volo al GATE che fornira' la lista dei passeggieri del volo.
+
+Il sistema dovra' essere semplice da aggiornare con nuovi voli.
+E' importante che il sistema sia molto affidabile.
+
+# Obiettivi/Specifiche
+1. Acquisto biglietti da Chiosco
+   1. clienti della compagnia dovranno poter comprare i biglietti da chiosco presente ad areoporto
+      1. il chiosco fornira' una lista di citta' raggiungibili (direttamente o indirettamente)
+         1. la lista dovra' essere presentata in ordine alfabetico
+      2. il chiosco dovra' richiedere la selezione della data di partenza 
+      3. una volta selezionata la citta' e la data il chiosco dovra' fornire la lista dei voli disponibili
+         1. la lista dovra' essere ordinata per orario di partenza
+         2. se volo indiretto dovra' visualizzare gli eventuali scali con i tempi di attesa per ogni scalo
+         3. dovra' visualizzare il tempo da partenza a destinazione per ogni volo disponibile
+         4. dovra' visualizzare il costo per ogni volo disponibile
+         5. dovra' visualizzare il numero di posti disponibili(non ancora occupati) per ogni volo
+         6. nel caso un volo sia FULL dovra' essere evidenziato in rosso e non selezionabile
+      4. il cliente dovra' selezionare il volo di interesse e la quantita' di posti desiderata
+      5. il cliente verra' guidato nella procedura di acquisto biglietto/i
+         1. inserire nome, cognome, codice fiscale
+         2. selezionare metodo di pagamento (PayPal o Carta di Credito)
+         3. inserire i dati per il pagamento (Paypal o CC)
+         4. fornire schermata con riepilogo ordine biglietto/i
+         5. stampa biglietti con opzione di inviare biglietto per email (inserendo indirizzo email)
+         6. ad ogni schermata sara' sempre possibile ritornare a schermata precedente oppure abbandonare l'operzione
