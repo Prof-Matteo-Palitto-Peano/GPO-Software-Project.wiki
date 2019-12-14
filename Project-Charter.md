@@ -24,6 +24,7 @@ E' importante che il sistema sia molto affidabile.
          3. dovra' visualizzare il tempo da partenza a destinazione per ogni volo disponibile
          4. dovra' visualizzare il costo per ogni volo disponibile
          5. dovra' visualizzare il numero di posti disponibili(non ancora occupati) per ogni volo
+         6. dovra' visualizzare il numero di volo per ogni tratta
          6. nel caso un volo sia FULL dovra' essere evidenziato in rosso e non selezionabile
       4. il cliente dovra' selezionare il volo di interesse e la quantita' di posti desiderata
       5. il cliente verra' guidato nella procedura di acquisto biglietto/i
@@ -33,3 +34,20 @@ E' importante che il sistema sia molto affidabile.
          4. fornire schermata con riepilogo ordine biglietto/i
          5. stampa biglietti con opzione di inviare biglietto per email (inserendo indirizzo email)
          6. ad ogni schermata sara' sempre possibile ritornare a schermata precedente oppure abbandonare l'operzione
+2. Dovra' fornire strumenti per l'assistente di volo
+   1. dovra' chiedere credenziali per entrare nell'area riservata
+   2. visualizzare il profilo (email, credenziali)
+   3. editare profilo
+   4. Generare la lista dei passeggieri
+      1. selezione volo 
+         1. da lista di citta' di destinazione (vedi selezione volo per clienti)
+         2. inserendo il Nro volo
+      2. stampa e/o invia email lista passaggeri 
+2. Dovra' fornire strumenti per la gestione dei voli
+   1. dovra' chiedere credenziali per entrare nell'area riservata
+   2. visualizzare il profilo (email, credenziali)
+   3. editare profilo
+   4. Gestire i voli
+      1. inserire/rimuovere/rinominare citta'
+         1. selezionare citta' da lista alfabetica o crearne una nuova
+         2. editare nome o rimuovere citta (con una x a finaco)
