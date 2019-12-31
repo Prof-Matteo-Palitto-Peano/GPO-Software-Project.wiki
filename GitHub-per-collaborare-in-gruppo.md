@@ -43,13 +43,13 @@ Nell'organizzazione ci saranno Amministratori che potranno gestire il gruppo, co
 
 <p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--QZCvg08O--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/qn81ijxls98grv0eenov.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--QZCvg08O--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/qn81ijxls98grv0eenov.png" alt="GitHub schermata iniziale" loading="lazy"></a></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Se non sei un hacker, devi prima accedere per vedere la schermata sopra. </font><font style="vertical-align: inherit;">😬</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Devi prima accedere al tuo account di GitHub per poter vedere la schermata sopra. </font><font style="vertical-align: inherit;">😬</font></font></p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">In alto a destra, hai questa </font></font><code>+</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">icona, facendo clic su di essa si aprirà questa finestra a discesa.</font></font></p>
 
-<p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--H07op1V5--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/8v2h0dcu3w3epkr8yzkz.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--H07op1V5--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/8v2h0dcu3w3epkr8yzkz.png" alt="Immagine della nuova opzione di organizzazione nel menu a discesa" loading="lazy"></a></p>
+<p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--H07op1V5--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/8v2h0dcu3w3epkr8yzkz.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--H07op1V5--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/8v2h0dcu3w3epkr8yzkz.png" alt="Immagine della nuova opzione di organizzazione nel menu a tendina" loading="lazy"></a></p>
 
-<p><font style="vertical-align: inherit;"></font><strong><font style="vertical-align: inherit;">Clicca su <font style="vertical-align: inherit;">Crea nuova organizzazione</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " per creare una nuova organizzazione. </font><font style="vertical-align: inherit;">😑</font></font></p>
+<p>Clicca su "<font style="vertical-align: inherit;"></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Crea nuova organizzazione</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " per creare una nuova organizzazione. </font><font style="vertical-align: inherit;">😑</font></font></p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Inserisci alcuni dettagli di base come il nome dell'organizzazione, l'ID e-mail, ecc. A partire da ora, puoi crearlo nel piano gratuito poiché non creeremo alcun progetto privato. </font><font style="vertical-align: inherit;">Quando crei un'organizzazione per la tua azienda o un team in cui desideri mantenere privato il tuo progetto, devi configurare le impostazioni di pagamento in questo passaggio.</font></font></p>
 
@@ -65,7 +65,7 @@ Nell'organizzazione ci saranno Amministratori che potranno gestire il gruppo, co
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Non ti preoccupare. </font><font style="vertical-align: inherit;">Al momento sei l'unico amministratore della tua organizzazione.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ma Anche se sei amministratore, non ti sara' possibile inviare il tuo codice al repository appena creato nella tua organizzazione.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ma anche se sei amministratore, non ti sara' possibile inviare il tuo codice al repository appena creato nella tua organizzazione.</font></font></p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Come ho detto prima, il repository è di proprietà dell'organizzazione. </font><font style="vertical-align: inherit;">Ciò significa che ogni membro che lavora ai progetti deve sapere cosa sta succedendo. </font><font style="vertical-align: inherit;">Quello che puoi fare e' di suggerire le modifiche e inviarle come proposta. </font><font style="vertical-align: inherit;">in modo che gli altri membri esaminino il codice e quando tutti lo approvano avremo l'opzione di memorizzarlo nel REPO. </font></font></p>
 
@@ -74,12 +74,11 @@ Nell'organizzazione ci saranno Amministratori che potranno gestire il gruppo, co
 <h3>
   <a name="forks" href="#forks" class="anchor">
   </a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-  forchette
+  Fork
 </font></font></h3>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Un fork non è altro che una copia del repository.</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Forchiamo!</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Un fork non è altro che una copia di un repository non tuo.</font></font></p>
+<p>Mentre il REPO originale non e' tuo e non lo puoi modificare, la copia e' tua e puoi apportare tutte le modifiche che ritieni giuste</p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Nella homepage del progetto della tua organizzazione, puoi vedere un pulsante chiamato " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Fork</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " in alto a destra, come mostrato di seguito.</font></font></p>
 
@@ -87,17 +86,13 @@ Nell'organizzazione ci saranno Amministratori che potranno gestire il gruppo, co
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Quando esegui il fork del repository appena creato nell'organizzazione, ti verrà chiesto con quale account desideri creare questo fork. </font><font style="vertical-align: inherit;">Fai clic sul tuo account dove vedi il tuo nome utente e la tua foto del profilo. </font><font style="vertical-align: inherit;">Ora hai la copia del repository della tua organizzazione sotto il tuo account. </font><font style="vertical-align: inherit;">Si chiama il fork del repository dell'organizzazione.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Sai cosa, sei il proprietario di questo repository fork copiato. </font><font style="vertical-align: inherit;">(Anche se eredita alcune delle sue proprietà del repository dell'organizzazione come le configurazioni di sicurezza, ecc.)</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Qual è la differenza tra un REPO ottenuto con il fork e un tuo repository personale creato ex-novo?</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Qual è la differenza tra il fork e il tuo repository?</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Il fork è sempre collegato al repository originale che sia di altri o di organizzazioni. </font><font style="vertical-align: inherit;">Quindi, una volta apportate delle modifiche, se vuoi, puoi proporle al repository genitore da cui hai fatto il fork.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Il fork è sempre collegato al repository originale di altri e delle altre organizzazioni come genitore. </font><font style="vertical-align: inherit;">Quindi, se vuoi proporre una modifica del codice al loro repository, puoi facilmente dare dalle forcelle poiché a quanto pare è genitore.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Non è invece possibile proporre modifiche al codice ad altri repository dai repository creati ex-novo sul proprio account. </font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Non è possibile proporre modifiche al codice ad altri repository da altri repository creati sul proprio account. </font><font style="vertical-align: inherit;">Semplicemente non funziona così.</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Puoi creare un numero qualsiasi di filiali e modificare qualsiasi cosa in questo progetto spingendo i tuoi impegni.</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ma come suggeriamo queste modifiche al repository dell'organizzazione? </font><font style="vertical-align: inherit;">Procedere ulteriormente per trovare la risposta.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ma come possiamo suggerire queste modifiche al repository dell'organizzazione? </font></font></p>
 
 <h3>
   <a name="pull-requests" href="#pull-requests" class="anchor">
