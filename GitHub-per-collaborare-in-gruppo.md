@@ -172,209 +172,65 @@ Nell'organizzazione ci saranno Amministratori che potranno gestire il gruppo, co
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Nei progetti dell'organizzazione, ogni volta che apportiamo modifiche, potremmo voler distribuire il nuovo codice.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Non verra' trattta la fase di distribuzione in quanto ci sono tonnellate di risorse disponibili per ciascun fornitore di servizi sui loro siti Web ufficiali e altre risorse online. </font><font style="vertical-align: inherit;">Vedremo solo come archiviamo la diversa versione della base di codice con l'uso di git e come differenzeremo l'ultima versione rilasciata per semplificare il processo di distribuzione.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Non verra' trattta la fase di distribuzione in quanto ci sono tonnellate di risorse disponibili per ciascun fornitore di servizi sui loro siti Web ufficiali e altre risorse online. </font><font style="vertical-align: inherit;">Vedremo solo come archiviare la vecchia versione del codice con l'uso di GIT (da non confodersi con GitHub) e come differenziare l'ultima versione rilasciata per semplificare il processo di distribuzione.</font></font></p>
 
 <h3>
   <a name="tags" href="#tags" class="anchor">
   </a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-  tag
+  tag (etichetta)
 </font></font></h3>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">I tag non sono altro che denominare una versione rilasciata del progetto e mantengono tutti i file del progetto in qualsiasi fase in un formato compresso come backup.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">I tag non sono altro che un modo per distinguere una versione rilasciata dalle versioni precedenti e mantenere tutti i file delle versioni precedenti in un formato compresso come backup.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Il processo è simile ai rami.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">In un certo senso un TAG è simile ai rami usati durante la fase di sviluppo...</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Creiamo un tag eseguendo il comando seguente aprendo una finestra terminale nella directory del progetto. </font></font><br>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Nel nostro computer locale di lavoro, creiamo un tag eseguendo il comando seguente aprendo una finestra terminale nella directory del progetto. </font></font><br>
 <code>git tag v1.0</code><br>
-<em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">v1.0</font></font></em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> è il nome del tag qui. </font><font style="vertical-align: inherit;">È proprio come un nome di ramo, puoi digitare qualsiasi cosa invece di quello.</font></font></p>
+<em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">v1.0</font></font></em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> è il nome del tag qui. </font><font style="vertical-align: inherit;">È proprio come un nome di ramo, puoi digitare qualsiasi cosa.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Spingiamo questo tag nel repository fork nel cloud. </font></font><br>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Spingiamo(PUSH) questo tag nel repository fork nel cloud. </font></font><br>
 <code>git push origin v1.0</code><br><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-Il comando sopra spingerà il tag sul tuo fork, il che significa che hai preso i file di progetto di backup nel tuo cloud. </font><font style="vertical-align: inherit;">Può essere recuperato e ripristinato in qualsiasi momento. </font><font style="vertical-align: inherit;">Quando qualcosa collassa nel server distribuito, è possibile utilizzare questi tag per ripristinare la versione precedente del progetto. </font><font style="vertical-align: inherit;">Di solito, i tag vengono inseriti nel repository dell'organizzazione anziché nel repository fork di chiunque per mantenere i tag disponibili a livello di organizzazione.</font></font></p>
+Il comando sopra spingerà/inviera' il tag sul tuo REPO ottenuto con il FORK del REPO dell'organizzazione, il che significa che hai inviato il file di backup nel tuo account GitHub. </font><font style="vertical-align: inherit;">Il backup può essere recuperato e ripristinato in qualsiasi momento. </font><font style="vertical-align: inherit;">Quando qualcosa andasse storto nel server che ospita l'appicazione, è possibile utilizzare questi tag per ripristinare la versione precedente del progetto. </font><font style="vertical-align: inherit;">Di solito, i tag vengono inseriti nel repository dell'organizzazione anziché nel repository personale.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Quindi, come possiamo ripristinare un tag trasferito nel cloud?</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Quindi, come possiamo ripristinare un tag trasferito nel CLOUD?</font></font></p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Il comando </font></font><code>git fetch origin</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">recupererà tutti i rami come sai. </font><font style="vertical-align: inherit;">Inoltre scaricherà tutti i tag sul tuo computer locale.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Potete vedere tutti i tag eseguendo, </font></font><code>git tag</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">. </font><font style="vertical-align: inherit;">Elencherà i nomi di tutti i tag nel tuo computer locale.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Potete vedere tutti i tag eseguendo il comando, </font></font><code>git tag</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">. </font><font style="vertical-align: inherit;">Elencherà i nomi di tutti i tag nel tuo computer locale.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Diciamo che hai fatto molti commit e sei passato con qualche altra filiale e il proprietario / gestore del prodotto ti chiede di eseguire il rollback alla </font><font style="vertical-align: inherit;">versione </font></font><em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">v1.0</font></font></em><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> nell'ambiente di sviluppo nel server cloud.</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Puoi recuperare tutti i tag dal cloud usando i comandi sopra elencati. </font><font style="vertical-align: inherit;">È possibile ripristinare un tag particolare utilizzando </font></font><code>git checkout origin/v1.0</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">proprio come il checkout a un ramo. </font><font style="vertical-align: inherit;">Ripristinerà il codice dal tag v1.0 durante il backup. </font><font style="vertical-align: inherit;">Ora puoi procedere con la distribuzione del codice sul server dal tuo computer locale.</font></font></p>
+<p><font style="vertical-align: inherit;">È possibile ripristinare un tag particolare utilizzando </font><code>git checkout origin/v1.0</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">proprio come il checkout a un ramo. </font><font style="vertical-align: inherit;">Ripristinerà il codice dal tag v1.0 disponibile nel backup. </font><font style="vertical-align: inherit;">Ora puoi procedere con la distribuzione del codice sul server dal tuo computer locale.</font></font></p>
 
 <h3>
   <a name="releases" href="#releases" class="anchor">
   </a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-  Uscite
+  Distribuzioni (Releases)
 </font></font></h3>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Distribuzioni multiple lungo la linea, tu o i tuoi membri del team non sarete in grado di ricordare quale versione viene distribuita quando e perché. </font><font style="vertical-align: inherit;">Inoltre, non possiamo avere una traccia di quale versione sia attualmente disponibile nel server. </font><font style="vertical-align: inherit;">Quindi abbiamo bisogno di seguirlo manualmente da qualche parte o semplicemente facciamo quanto segue per tenere traccia della versione live rilasciata del progetto.</font></font></p>
+<p>E' importante tenere traccia delle varie versioni che vengono distribuite, e quindi sapere quale versione e' stata distribuita per ultima</p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Puoi trovare una scheda chiamata " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">release</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " come mostrato di seguito.</font></font></p>
 
 <p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--lHgpgPHz--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/dth59za3j6y2t0r9ydsv.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--lHgpgPHz--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/dth59za3j6y2t0r9ydsv.png" alt="Immagine della scheda Rilasci" loading="lazy"></a></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Fare clic sulla </font><font style="vertical-align: inherit;">scheda </font><font style="vertical-align: inherit;">" </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Tag</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " come mostrato di seguito per visualizzare l'elenco dei tag finora trasferiti nel repository cloud.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Fare clic sulla </font><font style="vertical-align: inherit;">scheda </font><font style="vertical-align: inherit;">" </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Tag</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " come mostrato di seguito per visualizzare l'elenco dei tag finora trasferiti nel repository CLOUD.</font></font></p>
 
 <p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--LbMYbf_6--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/26zpy59j6gh88cbp6vzk.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--LbMYbf_6--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/26zpy59j6gh88cbp6vzk.png" alt="Immagine della scheda Tag" loading="lazy"></a></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Seleziona il tag che desideri nominare come ultima versione. </font><font style="vertical-align: inherit;">Quindi fare clic sul pulsante " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Modifica tag</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " nell'angolo in alto a destra, come mostrato di seguito.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Seleziona il tag che desideri nominare come ultima versione da distribuire. </font><font style="vertical-align: inherit;">Quindi fai clic sul pulsante " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Modifica tag</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " nell'angolo in alto a destra, come mostrato di seguito.</font></font></p>
 
 <p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--7y4O0bX3--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/9rni3yaqqgsjb5v7d91q.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--7y4O0bX3--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/9rni3yaqqgsjb5v7d91q.png" alt="Immagine dell'opzione per modificare il tag" loading="lazy"></a></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ora ti chiederanno alcuni dettagli da compilare. Non preoccuparti, non è una domanda di lavoro, ha solo pochi campi da digitare. 😉</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Compila i vari dettagli richiesti.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Digita qualsiasi nome nel campo " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Titolo rilascio</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> ", lo stesso del nome del tag andrebbe bene. </font><font style="vertical-align: inherit;">Quindi digita qualsiasi riepilogo su questa versione per informare i tuoi compagni di squadra sulla versione, se lo desideri, altrimenti lasciala vuota.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Digita qualsiasi nome nel campo " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Titolo rilascio</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> ", il nome del tag andrebbe bene. </font><font style="vertical-align: inherit;">Quindi digita qualsiasi riepilogo su questa versione, se lo desideri, altrimenti lasciala vuota.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Vai avanti e invia il rilascio.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Vai avanti per registrare la versione per il rilascio.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ora puoi vedere i dettagli di questo tag in alto contrassegnati come " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ultima versione</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " nella </font><font style="vertical-align: inherit;">pagina </font><font style="vertical-align: inherit;">" </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Rilasci</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " come mostrato di seguito.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ora puoi vedere i dettagli di questo tag in alto contrassegnato come " </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Ultima versione</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " nella </font><font style="vertical-align: inherit;">pagina </font><font style="vertical-align: inherit;">" </font></font><strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Rilasci</font></font></strong><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> " come mostrato di seguito.</font></font></p>
 
 <p><a href="https://res.cloudinary.com/practicaldev/image/fetch/s--hGm-IK1d--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/lvynknm81z45pxpr9pzb.png" class="article-body-image-wrapper"><img src="https://res.cloudinary.com/practicaldev/image/fetch/s--hGm-IK1d--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/lvynknm81z45pxpr9pzb.png" alt="Immagine dei dettagli dell'ultima versione" loading="lazy"></a></p>
 
 <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Puoi seguire gli stessi passaggi per inviare un nuovo tag ogni volta che è necessario distribuire una nuova versione sul server cloud.</font></font></p>
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Eccezionale! </font><font style="vertical-align: inherit;">Oggi abbiamo terminato i flussi di lavoro di base seguiti nella programmazione collaborativa nelle organizzazioni.</font></font></p>
-
-<h3>
-  <a name="advanced-features" href="#advanced-features" class="anchor">
-  </a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-  Funzionalità avanzate
-</font></font></h3>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Di seguito sono riportate alcune delle funzionalità avanzate di Git che è possibile utilizzare per rendere più intelligente il processo di sviluppo.</font></font></p>
-
-<ul>
-<li><p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Salvare le modifiche al codice in memoria senza eseguirne il commit o la perdita con la funzione di </font></font><code>git stash</code></p></li>
-<li><p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Modifica i messaggi di commit, schiacciando più commit in uno, rimuovi un commit in un ramo e molto altro con la funzione "Rebase" usando il comando </font></font><code>git rebase</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">.</font></font></p></li>
-<li><p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Vedi tutti i registri delle commit e anche il codice cambia con il </font></font><code>git log</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">comando.</font></font></p></li>
-<li><p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Utilizzare qualsiasi commit particolare effettuato in passato nel ramo corrente con l'uso del </font></font><code>git cherry-pick</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">comando</font></font></p></li>
-<li><p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Guarda le modifiche al codice con opzioni di filtro intelligenti come l'autore del commit o una determinata parola nel codice e molto altro per trovare eventuali commit in passato con il </font></font><code>git blame</code><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">comando</font></font></p></li>
-</ul>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Tutti i suddetti comandi devono essere utilizzati con alcune altre opzioni passate insieme per farlo funzionare effettivamente. </font><font style="vertical-align: inherit;">Scoprili prima di usarli e assicurati di non comprimere la base di codice e perdere nulla.</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Se ti piace questo post, ti piace. </font><font style="vertical-align: inherit;">Aggiungilo anche ai preferiti se lo hai trovato davvero utile. </font><font style="vertical-align: inherit;">😉</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Connettiamoci su piattaforme social,</font></font></p>
-
-<p><a href="https://github.com/ravirajthedeveloper"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">GitHub</font></font></a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> , </font></font><a href="https://www.linkedin.com/in/ravirajsubramanian"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">LinkedIn</font></font></a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> , </font></font><a href="https://twitter.com/ThisIsRaviraj"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Twitter</font></font></a></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Buona codifica. </font><font style="vertical-align: inherit;">👩💻🙂</font></font></p>
-
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">- </font></font><a href="https://about.me/ravirajsubramanian"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Raviraj Subramanian</font></font></a></p>
-
-
-      </div>
-      <div class="article-actions" id="article-reaction-actions">
-  <button id="reaction-butt-like" class="article-reaction-butt like-reaction-button activated" data-category="like" alt="heart-emoji" title="cuore">
-    <img alt="cuore" src="https://practicaldev-herokuapp-com.freetls.fastly.net/assets/emoji/emoji-one-heart-855b5a6263042e4c9448cf2cb0dd2e201598b77b1e3f1dc041492bc0128d9fb8.png"><span class="reaction-number" id="reaction-number-like"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">29</font></font></span>
-  </button>
-  <button id="reaction-butt-unicorn" class="article-reaction-butt unicorn-reaction-button activated" data-category="unicorn" alt="unicorn-emoji" title="unicorno">
-    <img alt="unicorno" src="https://practicaldev-herokuapp-com.freetls.fastly.net/assets/emoji/emoji-one-unicorn-695106da1194513bfa0092f1a75943f59089be7d6addbc7459bdfab80f5709e6.png"><span class="reaction-number" id="reaction-number-unicorn"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">13</font></font></span>
-  </button>
-  <button id="reaction-butt-readinglist" class="article-reaction-butt readinglist-reaction-button activated" data-category="readinglist" alt="unicorn-emoji" title="lista di lettura">
-    <img alt="lista di lettura" src="https://practicaldev-herokuapp-com.freetls.fastly.net/assets/emoji/emoji-one-bookmark-040f92162fa88c379d9d4e04bc5c192b1eb0b080d109dfaf3c9b1a60a1aeef0a.png"><span class="reaction-number" id="reaction-number-readinglist"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">26</font></font></span>
-  </button>
-  <a class="article-actions-tweet-button" id="article-actions-tweet-button" rel="noopener" target="_blank" href="https://twitter.com/intent/tweet?text=&quot;How%20to%20use%20Git%20and%20GitHub%20for%20collaborative%20programming%3F&quot; by Raviraj Subramanian %23DEVcommunity https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3">
-    <img src="https://practicaldev-herokuapp-com.freetls.fastly.net/assets/twitter-99c56e7c338b4d5c17d78f658882ddf18b0bbde5b3f42f84e7964689e7e8fb15.svg" alt="logo twitter">
-  </a>
-  <a class="article-actions-comments-count" href="#comments" id="jump-to-comments"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-    DISCUSS
-       </font></font><span class="article-actions-comments-count-number"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">(3)</font></font></span>
-  </a>
-  <div class="article-share-action-block">
-    <button id="article-show-more-button" class="dropbtn" aria-label="Attiva / disattiva il menu a discesa">
-      <img src="https://practicaldev-herokuapp-com.freetls.fastly.net/assets/three-dots-943ace87a6e3393984e260d09db4d12e3793f6658c33197e93c01ba552c165ba.svg" class="dropdown-icon" alt="icona del menu a discesa">
-    </button>
-    <div class="dropdown-content">
-      <div>
-        <div class="dropdown-link-row">
-          <clipboard-copy for="article-copy-link-input" aria-live="polite" aria-controls="article-copy-link-announcer" tabindex="0" role="button">
-            <input type="text" id="article-copy-link-input" value="https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3" readonly="">
-            <img id="article-copy-icon" src="https://practicaldev-herokuapp-com.freetls.fastly.net/assets/content-copy-d564d822fccd292272dc5db1b788fe414691a408b10ccf1b34dfc366bd19eeeb.svg" alt="Copy to Clipboard">
-            <span id="article-copy-link-announcer" role="alert" hidden="">Copied to Clipboard</span>
-          </clipboard-copy>
-        </div>
-        <web-share-wrapper shareurl="https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3" sharetext="How to use Git and GitHub for collaborative programming?" template="web-share-button">
-          <div class="dropdown-link-row">
-            <a target="_blank" href="https://twitter.com/intent/tweet?text=&quot;How%20to%20use%20Git%20and%20GitHub%20for%20collaborative%20programming%3F&quot; by Raviraj Subramanian %23DEVcommunity https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3">
-              Share to Twitter
-            </a>
-          </div>
-          <div class="dropdown-link-row">
-            <a target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3&amp;title=How to use Git and GitHub for collaborative programming?&amp;summary=Usage of Git and GitHub features for a better development process as an organization&amp;source=dev.to">
-              Share to LinkedIn
-            </a>
-          </div>
-          <div class="dropdown-link-row">
-            <a target="_blank" href="https://www.reddit.com/submit?url=https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3&amp;title=How to use Git and GitHub for collaborative programming?">
-              Share to Reddit
-            </a>
-          </div>
-          <div class="dropdown-link-row">
-            <a target="_blank" href="https://news.ycombinator.com/submitlink?u=https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3&amp;t=How to use Git and GitHub for collaborative programming?">
-              Share to Hacker News
-            </a>
-          </div>
-          <div class="dropdown-link-row">
-            <a target="_blank" href="https://www.facebook.com/sharer.php?u=https://dev.to/ravirajthedeveloper/how-to-use-git-and-github-for-collaborative-programming-14a3">
-              Share to Facebook
-            </a>
-          </div>
-        </web-share-wrapper>
-        <template id="web-share-button">
-          <div class="dropdown-link-row"><a href="#">Share Post</a></div>
-        </template>
-        <div class="dropdown-link-row"><a href="/report-abuse">Report Abuse</a></div>
-      </div>
-    </div>
-  </div>
-</div>
-      <div class="html-variant-wrapper" id="html-variant-article-show-below-article" data-variant-id="157">
-        <style>
-.base-article-show-sidebar-variant {
-  font-size: 1.1em;
-  line-height: 1.4em;
-  margin: 15px auto 5px;
-  width: 290px;
-  padding: 0px 0px 10px;
-  background: #021838;
-  color: white;
-  border-radius: 3px;
-}
-
-.base-article-show-sidebar-variant a {
-  color: #a3c9ff;
-  text-decoration: underline;
-}
-
-
-.base-article-show-sidebar-variant img {
-  width: 100%;
-  border-top-left-radius: 3px;
-  border-top-right-radius: 3px;
-}
-
-
-.base-article-show-sidebar-variant p {
-  padding: 0px 20px;
-}
-</style>
-
-
-<div class="base-article-show-sidebar-variant">
-  <img src="https://i.giphy.com/media/tHpaQSfGp0C1rwhxAa/giphy.gif">
-  <p>
-   <b><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Occhi dolenti?</font></font></b>
-  </p>
-  <p>
-   <b><a href="/enter"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">dev.to</font></font></a></b><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> ora ha la modalità dark.
-  </font></font></p>
-  <p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">
-    Vai alla sezione "misc" delle </font></font><b><a href="/enter"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">tue impostazioni</font></font></a></b><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> e seleziona il </font></font><b><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">tema notte</font></font></b><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> ❤️
-  </font></font></p>
-</div>
-      </div>
 
     </article>
