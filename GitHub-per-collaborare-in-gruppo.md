@@ -15,8 +15,7 @@
 <li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Processo di revisione del codice</font></font></li>
 <li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Distribuzione</font></font></li>
 <li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">tag</font></font></li>
-<li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Uscite</font></font></li>
-<li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Funzionalità avanzate</font></font></li>
+<li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Distribuzioni (Releases)</font></font></li>
 </ul>
 
 <p>Per poter collaborare con PARI POTERI allo stesso progetto, abbiamo bisogno di un progetto che non sia di qualcuno in particolare, ma di un gruppo di persone che in GitHub e' chiamato ORGANIZATION</p>
