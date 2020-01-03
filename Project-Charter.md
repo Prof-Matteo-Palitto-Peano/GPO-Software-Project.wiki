@@ -9,8 +9,10 @@ Inoltre la lista dei passeggeri di ogni volo potra' essere disponibile agli assi
 Visto che operiamo in tanti aereoporti sparsi per il mondo, ogni aereoporto dovra' offrire dei chioschi per l'aquisto dei biglietti. Naturalmente piu' e' grande l'aereoporto piu' chioschi dovranno essere installati.
 Ci sara' un chiosco per l'assistente di volo al GATE che fornira' la lista dei passeggieri del volo.
 
-Il sistema dovra' essere semplice da aggiornare con nuovi voli.
+Il sistema dovra' essere semplice da aggiornare con nuovi voli e intuitivo da usare.
 E' importante che il sistema sia molto affidabile.
+
+Dovra' essere fornita una documentazione completa di tutte le funzionalita' (User Manual, Admin Manual, e il manuale per l'assistente di volo). Le istruzioni dovranno comprendere le modalita' di installazione dei vari componenti.
 
 # Obiettivi/Specifiche
 1. Acquisto biglietti da Chiosco
@@ -51,3 +53,34 @@ E' importante che il sistema sia molto affidabile.
       1. inserire/rimuovere/rinominare citta'
          1. selezionare citta' da lista alfabetica o crearne una nuova
          2. editare nome o rimuovere citta (con una x a finaco)
+
+
+# Attori Principali e loro ruolo (STAKEHOLDERs)
+* Project Manager - TUTTI i componenti della azienda SoftWare
+* Cliente - Azienda Volo Srl
+* sviluppatori - TUTTI i componenti della azienda SoftWare
+* Utenti - Persone che acquistano i biglietti, amministratore sistema, assistenti di volo, installatori
+* Altri - Aereoporti che ospiteranno i chioschi
+
+## Ambito
+Il vincolo principale per l'azienda cliente e' la qualita' del prodotto finale.
+Per poter ottenere un lavoro di qualita' saranno molto importanti i test che verranno eseguiti, il peer review del codice e la corretta documentazione del progetto.
+
+Inoltre dovra' essere dedicata particolare attenzione alla GUI che dovra' rendere le varie operazioni degli ute nti del sistema semplice e intuitivo.
+
+Per non incorrere a insoddisfazioni dell'azienda cliente, verra' richiesta una approvazione della GUI.
+
+Saranno comprese le dimostrazioni all'azienda cliente del sistema a compimento di ogni fase dello sviluppo del sistema.
+
+1. Amministrazione (gestione dei voli)
+2. Acquisto biglietto
+3. assistente di volo
+
+In modo simile per quanto riguarda la documentazione:
+1. User Manual
+2. Admin Manual
+3. Stewart Manual
+4. Installation Manual
+
+Sara' compito dell'azienda cliente di fornire eventuali vincoli di realizzazione che gli aereoporti potrebbero richiedere.
+
