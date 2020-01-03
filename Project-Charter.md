@@ -59,6 +59,7 @@ Dovra' essere fornita una documentazione completa di tutte le funzionalita' (Use
 * Project Manager - TUTTI i componenti della azienda SoftWare
 * Cliente - Azienda Volo Srl
 * sviluppatori - TUTTI i componenti della azienda SoftWare
+* Autori Documentazione - TUTT i componenti della azienda SoftWare
 * Utenti - Persone che acquistano i biglietti, amministratore sistema, assistenti di volo, installatori
 * Altri - Aereoporti che ospiteranno i chioschi
 
@@ -76,9 +77,9 @@ Saranno comprese le dimostrazioni all'azienda cliente del sistema a compimento d
 2. Acquisto biglietto
 3. assistente di volo
 
-In modo simile per quanto riguarda la documentazione:
-1. User Manual
-2. Admin Manual
+Verranno fornite all'azienda cliente la documentazione per loro revisione durante le varie fasi di sviluppo
+1. Admin Manual
+2. User Manual
 3. Stewart Manual
 4. Installation Manual
 
