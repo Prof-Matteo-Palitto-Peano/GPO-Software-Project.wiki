@@ -1,6 +1,6 @@
 <article itemscope="" itemtype="http://schema.org/Article" itemprop="mainEntity">
 
-<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">In questo post vedremo come possiamo migliorare le conoscenze su </font></font><a href="https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">VCS (Version Control System)</font></font></a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> e rendere il nostro processo di sviluppo più strutturato per lavorare con una comunità o colleghi per una migliore programmazione collaborativa.</font></font></p>
+<p><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">In questo post vedremo come possiamo migliorare le conoscenze su </font></font><a href="https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">VCS (Version Control System)</font></font></a><font style="vertical-align: inherit;"><font style="vertical-align: inherit;"> e rendere il nostro processo di sviluppo più strutturato per lavorare con un gruppo di colleghi.</font></font></p>
 
 <h2>
   <a name="catalog" href="#catalog" class="anchor">
@@ -9,7 +9,7 @@
 </font></font></h2>
 
 <ul>
-<li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">organizzazioni</font></font></li>
+<li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Organizzazioni</font></font></li>
 <li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Fork</font></font></li>
 <li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Richieste pull</font></font></li>
 <li><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Processo di revisione del codice</font></font></li>
