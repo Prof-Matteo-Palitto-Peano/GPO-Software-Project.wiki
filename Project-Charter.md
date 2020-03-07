@@ -84,4 +84,6 @@ Verranno fornite all'azienda cliente la documentazione per loro revisione durant
 4. Installation Manual
 
 Sara' compito dell'azienda cliente di fornire eventuali vincoli di realizzazione che gli aereoporti potrebbero richiedere.
+### WBS
+![image](https://user-images.githubusercontent.com/56297329/76147334-883b3380-609b-11ea-99f0-af14f272f936.png)
 
