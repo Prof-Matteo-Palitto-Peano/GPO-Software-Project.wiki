@@ -87,3 +87,6 @@ Sara' compito dell'azienda cliente di fornire eventuali vincoli di realizzazione
 ### WBS
 ![image](https://user-images.githubusercontent.com/56297329/76147526-7ce90780-609d-11ea-86cf-c26b2fd53a6b.png)
 
+## Procedure di verifica dell'avanzamento dei lavori
+Si identificano le seguenti MILE STONE:
+1. 
