@@ -42,7 +42,4 @@ Prima che la proposta venga consegnata al cliente, la proposta dovra' essere fir
 
 Al termine della contrattazione tra azienda e cliente, il progetto, nel caso venga accettato, entra nella fase di Progettazione.
 
-## Progettazione
-Nella fase di progettazione, una delle prime cose che deve essere identificato e' il TEAM di sviluppo.
-
-Per fare cio' si puo' far uso della (Matrice di Responsibilita'](https://github.com/Prof-Matteo-Palitto-Peano/GPO-Software-Project/wiki/Matrice-delle-Responsibilita')
+## [Progettazione](https://github.com/Prof-Matteo-Palitto-Peano/GPO-Software-Project/wiki/Progettazione)
