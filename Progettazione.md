@@ -1,4 +1,4 @@
-In questa fase il P.M. come prima cosa deve individuare il TEAM di progettazione.
+Nella fase di progettazione, una delle prime cose che deve essere identificato e' il TEAM di sviluppo.
 
 In una grande azienda i vari TEAM manager faranno a gara per cercare di ottenere il mandato di realizzazione del progetto (o parte del progetto).
 
@@ -10,7 +10,13 @@ NOTA: A differenza della WBS questa scoposizione e' prettamente di tipo tecnico.
 
 Sara' quindi ora di scegliere i singoli sviluppatori, e' generalmente compito del TEAM Manager che conosce i membri del proprio team ad assegnare i vari macroblocchi.
 
-Ogni membro del team di sviluppo sara' quindi impegnato a "studiare" il HLD e produrre un documento Low Level Design del Macroblocco che deve sviluppare.
+Per fare cio' si puo' far uso della [Matrice di Responsibilita'](https://github.com/Prof-Matteo-Palitto-Peano/GPO-Software-Project/wiki/Matrice-delle-Responsibilita')
+
+Ogni membro del team di sviluppo sara' quindi impegnato a "studiare" il HLD e produrre un documento Low Level Design (LLD) del Macroblocco che deve sviluppare.
+
+LLD conterra' tutte le strutture dati impiegate e come si intende suddividere l'organizzazione del codice fino a livello di codice.
+
+Un altra importante caratterisctica di questi documenti e' la definizione dei test che si intendono eseguire sia a livello di moduli (negli LLD) che a livello di sistema (HLD).
 
 Dopo una fase di revisione del proprio LLD da parte degli altri team members, sara' quindi pronto per entrare nella fase di REALIZZAZIONE.
 
