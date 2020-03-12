@@ -89,4 +89,22 @@ Sara' compito dell'azienda cliente di fornire eventuali vincoli di realizzazione
 
 ## Procedure di verifica dell'avanzamento dei lavori
 Si identificano le seguenti MILE STONE:
-1. 
+
+1. Definizione richiesta cliete
+2. Project Charter
+3. Contratto
+4. Selezione team di sviluppo
+5. HLD Document
+6. Definizione Test di Sistema
+7. Manuali utenti/amministratore/steward
+8. LLD Document
+9. Definizione Test funzionali
+10. Revisione LLD/Manuali
+11. Revisione codice/risultati test funzionali
+12. Revisione test di Sistema
+13. Manuale di installazione
+14. Revisione Manuale di installazione
+15. Dimostrazione cliente
+16. Formazione amministratore e installatori
+17. Installzione on site
+18. Consegna con dimostrazione 1mo areoporto
