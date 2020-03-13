@@ -110,13 +110,17 @@ Si identificano le seguenti MILE STONE:
 18. Consegna con dimostrazione 1mo areoporto
 
 ## Analisi Risorse
-In totale saranno disponibili 3 persone, ogni persona (p1, p2, p3) avra' piu' ruoli durante il corso dello sviluppo.
+In totale saranno disponibili 3 persone, ogni persona (Rossi, Bianchi, Verdi) avra' piu' ruoli durante il corso dello sviluppo.
 
-1. Project Manager | Tech Manager (p1, p2, p3)
-2. Lead Designer (p1)
-3. 3x Sviluppatori codice/Manuali (p1, p2, p3)
+1. Tech Manager (Rossi)
+2. Project Manager (Bianchi)
+3. Lead Designer (Verdi)
+4. 3x Sviluppatori codice/Manuali (Rossi, Bianchi, Verdi)
 
 Saranno necessari 3x PC, uno per ogni sviluppatore
+
+### Matrice delle Resposnibilta' (RACI)
+![image](https://user-images.githubusercontent.com/56297329/76639399-579d4300-654e-11ea-8865-20ccca56c2d1.png)
 
 ## Pianificazione temporale
 ![image](https://user-images.githubusercontent.com/56297329/76634134-2587e300-6546-11ea-8006-69e605960ce2.png)
@@ -128,3 +132,26 @@ Saranno necessari 3x PC, uno per ogni sviluppatore
 4. Inesperienza team di sviluppo
 
 ## Analisi dei costi
+### Costi Diretti
+Specifici alla realizzazione del progetto, in questo caso sarebbero le ore di lavoro.
+
+Supponiamo per semplicita' che 
+1. i 3 membri del team siano pagati 20 Eur/ora.
+2. che ogni membro lavori 2 ore/gg per questo progetto
+3. la durata del progetto sia di 65 gg
+
+Costo Diretto = 20euro x 2ore x 65gg x 3membri = 7.800,00 Euri
+
+### Costi indiretti
+Supponiamo 
+1. costo PC = 1.000 Euri
+2. durata PC = 4 anni = 48 mesi
+3. Durata progetto 3 mesi
+
+Costo PC = 3pc x 1.000Euri x 3mesi / 48mesi =~ 190 Euri
+Altri costi = 110 Euri
+
+Costi Indiretti = 190 + 110 = 300 Euri
+
+### Costo totale progetto
+7.800 + 300 = 8.100 Euri
