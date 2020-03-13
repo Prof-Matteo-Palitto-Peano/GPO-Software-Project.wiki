@@ -109,6 +109,15 @@ Si identificano le seguenti MILE STONE:
 17. Installzione on site
 18. Consegna con dimostrazione 1mo areoporto
 
+## Analisi Risorse
+In totale saranno disponibili 3 persone, ogni persona (p1, p2, p3) avra' piu' ruoli durante il corso dello sviluppo.
+
+1. Project Manager | Tech Manager (p1, p2, p3)
+2. Lead Designer (p1)
+3. 3x Sviluppatori codice/Manuali (p1, p2, p3)
+
+Saranno necessari 3x PC, uno per ogni sviluppatore
+
 ## Pianificazione temporale
 ![image](https://user-images.githubusercontent.com/56297329/76634134-2587e300-6546-11ea-8006-69e605960ce2.png)
 
