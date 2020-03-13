@@ -108,3 +108,14 @@ Si identificano le seguenti MILE STONE:
 16. Formazione amministratore e installatori
 17. Installzione on site
 18. Consegna con dimostrazione 1mo areoporto
+
+## Pianificazione temporale
+![image](https://user-images.githubusercontent.com/56297329/76634134-2587e300-6546-11ea-8006-69e605960ce2.png)
+
+## Analisi dei rischi
+1. Problemi tecnici (sostituzione PC)
+2. Problemi di salute (malattia sviluppatori)
+3. Calamita' naturali (corona virus)
+4. Inesperienza team di sviluppo
+
+## Analisi dei costi
