@@ -46,13 +46,18 @@ Consideriamo il progetto della Chat TCP.
 * Utilizzo di Socket TCP
 
 # Suddivisione in Blocchi
+![image](https://user-images.githubusercontent.com/56297329/79322125-abfc5f80-7f0c-11ea-9429-ce0fdb0c5b4c.png)
 
 ## Client
+![image](https://user-images.githubusercontent.com/56297329/79322194-c33b4d00-7f0c-11ea-92cf-e0f54d35ccbd.png)
+
 * Ricevimento messaggi e stampa messaggi
 * Invio messaggi
 * GUI
 
 ## Server
+![image](https://user-images.githubusercontent.com/56297329/79322230-d2ba9600-7f0c-11ea-82b4-0e21a56c0163.png)
+
 * Ricevimento messaggi
 * invio messaggi
 * gestione messaggi
