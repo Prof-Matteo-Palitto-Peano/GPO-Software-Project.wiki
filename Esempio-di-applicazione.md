@@ -1,5 +1,7 @@
 ## Data Base
-
+```sql
+CREATE DATABASE TEST;
+```
 ## creo la tabella 
 ```sql
 create table Employees
